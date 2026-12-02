@@ -1,0 +1,38 @@
+Compiled 36 files; verified model and bundle.
+PASS	finite integers, config schema and reset
+PASS	bounded notebook, atomic counts and independent build budgets
+PASS	documented intervals, overlap and unknown gap
+PASS	responsive bounds at five resolutions and three scales
+PASS	isolated missing dependencies, profile validation and respawn
+PASS	mount, duplicate start and dashboard sampling
+PASS	all navigation buttons, keyboard shortcuts and focus
+PASS	progression forms, invalid input, objective completion
+PASS	fruit search, empty state, rarity and independent comparison
+PASS	favorite filter, paginated island navigation
+PASS	inventory filters and collection target
+PASS	combat dummy, boss log and sea activity
+PASS	build editor, comparison, locale and settings recovery
+PASS	mouse slider, low power timer, minimize and restore
+PASS	small-screen touch drawer, bounded drag and restore
+churn: nodes=113 connections=34 Lua heap 860.0 -> 859.0 KiB
+PASS	navigation churn releases UI nodes and connections
+PASS	confirmed shutdown, idempotence and clean restart
+diagnostic	[Vox Seas Hub]	Combat	suite.luau:2406: controlled fault
+PASS	second package collision, renderer failure and retry
+PASS	touch-only cold start and actual timer callbacks in the simulation
+19 integration/domain checks passed
+Catalog	195	entries
+PASS	database uniqueness, provenance and published roster coverage
+PASS	accent-insensitive literal search, combined filters and stable sorting
+PASS	all database categories and detail fields render
+PASS	instant global search keeps textbox alive and replaces previous debounce
+PASS	favorites, obtained checklist, recent order and restart persistence
+PASS	double-buffer recovery after interrupted writes and schema rejection
+PASS	write errors are isolated and reentrant saves rejected
+PASS	optional storage and animation unavailable; close button releases all resources
+PASS	accessibility toggles and database pagination
+PASS	optional animation service throws without preventing startup
+10 companion checks passed
+PASS remote artifact with script=nil
+PASS exported modular model entry, imports, navigation and teardown
+PASS standalone LocalScript entry and teardown
